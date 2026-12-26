@@ -4,7 +4,7 @@
 
 ## anthropics/skills
 
-Anthropic · [原仓库](https://github.com/anthropics/skills) · [固定版本](https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0) · [原包](https://github.com/Cata-Lnitc/coding-skills-archive/releases/download/archive-1/anthropics--skills-c82f95bc.zip)
+Anthropic · [原仓库](https://github.com/anthropics/skills) · [固定版本](https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0) · [仅上游](https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0)
 
 - [skills/academy-guide/SKILL.md](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/academy-guide/SKILL.md)
 - [skills/algorithmic-art/SKILL.md](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/algorithmic-art/SKILL.md)
@@ -203,7 +203,7 @@ ConardLi · [原仓库](https://github.com/ConardLi/garden-skills) · [固定版
 
 ## greensock/GSAP
 
-GreenSock · [原仓库](https://github.com/greensock/GSAP) · [固定版本](https://github.com/greensock/GSAP/tree/5e6c35ff8eedea12d4f229129def635277d8b0f2) · [原包](https://github.com/Cata-Lnitc/coding-skills-archive/releases/download/archive-1/greensock--GSAP-5e6c35ff.zip)
+GreenSock · [原仓库](https://github.com/greensock/GSAP) · [固定版本](https://github.com/greensock/GSAP/tree/5e6c35ff8eedea12d4f229129def635277d8b0f2) · [仅上游](https://github.com/greensock/GSAP/tree/5e6c35ff8eedea12d4f229129def635277d8b0f2)
 
 配套项目，未包含 SKILL.md。
 

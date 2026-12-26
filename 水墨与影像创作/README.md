@@ -22,13 +22,13 @@ Mr-funny · [原仓库](https://github.com/Mr-funny/hbg-classical-poem-silk-vide
 
 ## 23ag1/ink-wash-painting-skill
 
-23ag1 · [原仓库](https://github.com/23ag1/ink-wash-painting-skill) · [固定版本](https://github.com/23ag1/ink-wash-painting-skill/tree/0f4b923facf4c4f4eb149d97f96e12376e8c90f6) · [原包](https://github.com/Cata-Lnitc/coding-skills-archive/releases/download/archive-1/23ag1--ink-wash-painting-skill-0f4b923f.zip)
+23ag1 · [原仓库](https://github.com/23ag1/ink-wash-painting-skill) · [固定版本](https://github.com/23ag1/ink-wash-painting-skill/tree/0f4b923facf4c4f4eb149d97f96e12376e8c90f6) · [仅上游](https://github.com/23ag1/ink-wash-painting-skill/tree/0f4b923facf4c4f4eb149d97f96e12376e8c90f6)
 
 - [SKILL.md](https://github.com/23ag1/ink-wash-painting-skill/blob/0f4b923facf4c4f4eb149d97f96e12376e8c90f6/SKILL.md)
 
 ## lemomo-ai/lemo-opuscar
 
-Lemomo / LemoLab · [原仓库](https://github.com/lemomo-ai/lemo-opuscar) · [固定版本](https://github.com/lemomo-ai/lemo-opuscar/tree/439b98af08b04400f8fd8a8dd19cd773c0c96532) · [原包](https://github.com/Cata-Lnitc/coding-skills-archive/releases/download/archive-1/lemomo-ai--lemo-opuscar-439b98af.zip)
+Lemomo / LemoLab · [原仓库](https://github.com/lemomo-ai/lemo-opuscar) · [固定版本](https://github.com/lemomo-ai/lemo-opuscar/tree/439b98af08b04400f8fd8a8dd19cd773c0c96532) · [仅上游](https://github.com/lemomo-ai/lemo-opuscar/tree/439b98af08b04400f8fd8a8dd19cd773c0c96532)
 
 - [plugin/skills/lemo-opuscar/SKILL.md](https://github.com/lemomo-ai/lemo-opuscar/blob/439b98af08b04400f8fd8a8dd19cd773c0c96532/plugin/skills/lemo-opuscar/SKILL.md)
 - [tools/directory/SKILL.md](https://github.com/lemomo-ai/lemo-opuscar/blob/439b98af08b04400f8fd8a8dd19cd773c0c96532/tools/directory/SKILL.md)
